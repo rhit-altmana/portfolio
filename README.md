@@ -2,7 +2,14 @@
 
 Mechanical design, robotics and mechatronics projects from Rose-Hulman Institute of Technology, along with engineering co-op experience at Altec and Barry-Wehmiller Design Group.
 
-[Portfolio](https://aaron-altman.dearnorth4.chatgpt.site/)
+**[View the portfolio](https://rhit-altmana.github.io/portfolio/)**
+
+## Project highlights
+
+- [MagRep](https://rhit-altmana.github.io/portfolio/project.html?id=magrep) tracks weight, reps and range of motion on a cable machine.
+- [Semi-Automatic Pizza Former](https://rhit-altmana.github.io/portfolio/project.html?id=pizza-former) coordinates a pneumatic press, custom augers and servos.
+- [CHRISTIAN Lab Automation](https://rhit-altmana.github.io/portfolio/project.html?id=christian) explores a six-axis robot workcell for testing activated carbon.
+- [Digicam](https://rhit-altmana.github.io/portfolio/project.html?id=digicam) combines camera software, controls, circuit board design and a printed enclosure.
 
 ## Preview
 
