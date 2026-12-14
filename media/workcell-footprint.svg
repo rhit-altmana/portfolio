@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="775" viewBox="0 0 1050 775" role="img">
+ <title>Lab automation  /  Station footprints</title>
+ <defs><pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.25" fill="#d7dfdc"/></pattern>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#a73910"/></marker></defs>
+ <style>text{font-family:Arial,Helvetica,sans-serif;fill:#1d2526}.heading{font-weight:bold;font-size:38px}.sub{font-size:25px;fill:#4a5956}.note{font-size:21px;fill:#44524c}.dim{stroke:#a73910;stroke-width:2.5;marker-start:url(#arrow);marker-end:url(#arrow)}.ext{stroke:#a73910;stroke-width:1.7;fill:none}.txt{font-weight:bold;font-size:26px;text-anchor:middle;fill:#9f360f;paint-order:stroke;stroke:#f7f9f7;stroke-width:11;stroke-linejoin:round}.label{font-weight:bold;font-size:25px;text-anchor:middle}.outline{stroke:#243330;stroke-width:3;fill:#edf1ee}.dash{fill:none;stroke:#78847f;stroke-width:2;stroke-dasharray:10 8}</style>
+ <rect width="1050" height="775" fill="#f7f9f7"/><rect x="42" y="47" width="9" height="74" fill="#f45e24"/>
+ <text x="73" y="76" class="heading">Lab automation  /  Station footprints</text><text x="73" y="117" class="sub">Top view  ·  Equipment envelopes at the same scale</text>
+ <rect x="41" y="148" width="968" height="532" fill="url(#dots)"/>
+ <rect class="outline" x="105" y="244" width="250" height="330" rx="10"/><rect x="155" y="301.5" width="150" height="215" rx="5" fill="#ffdbbe" stroke="#a73910" stroke-width="3"/><rect class="outline" x="671" y="244" width="270" height="330" rx="10"/>
+<text x="230" y="198" class="label">Primary shaker</text><text x="806" y="198" class="label">Titration shaker</text>
+<text x="230" y="261" class="txt" transform="translate(0 21)">250 mm</text><text x="806" y="282" class="txt">270 mm</text>
+<text x="230" y="393" class="label">Hot plate</text><text x="230" y="434" text-anchor="middle" class="note">150 × 215</text>
+<path d="M696 305h220v245H696zM767 305v245M844 305v245M696 386h220M696 467h220" class="dash"/>
+<text x="230" y="626" class="label">DAIHAN SHR-1D</text><text x="806" y="626" class="label">DLAB SK-L180-E</text><path class="ext" d="M365 244H661M365 574H661"/><g transform="translate(514 244) rotate(90)"><path class="dim" d="M0 0H330"/><text transform="translate(165.0 0) rotate(180)" class="txt" y="8">330 mm</text></g>
+ <path d="M42 700H1008" stroke="#cbd4d0" stroke-width="2"/><text x="45" y="742" class="note">Planning dimensions in mm. Fixture clearances and motion envelopes are still under review.</text></svg>
